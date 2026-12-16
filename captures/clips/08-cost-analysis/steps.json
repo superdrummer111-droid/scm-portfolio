@@ -1,0 +1,89 @@
+{
+  "module": "08-cost-analysis",
+  "title": "원가관리: 저장 차수 열기 → 품목별 제조원가 → 원가분석 집계 → 원가추이",
+  "frames": [
+    {
+      "file": "01-period-select.png",
+      "caption": "월별 제조원가: 저장된 ERP 원가 차수를 선택해 불러오기(조회 전용)",
+      "cursor": {
+        "x": 1737,
+        "y": 109
+      },
+      "click": false,
+      "hover": false,
+      "highlight": {
+        "x": 1670,
+        "y": 91,
+        "w": 133,
+        "h": 35,
+        "label": "저장 차수 열기"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "02-monthly-cost-loading.png",
+      "caption": "저장본을 불러와 품목별 제조원가 표를 계산",
+      "cursor": {
+        "x": 1737,
+        "y": 109
+      },
+      "click": true,
+      "hover": false,
+      "durationMs": 2400
+    },
+    {
+      "file": "03-monthly-cost.png",
+      "caption": "품목별 제조원가: 재료비·노무비·경비를 품목 단위로 배부한 결과",
+      "cursor": {
+        "x": 954,
+        "y": 590
+      },
+      "click": true,
+      "hover": false,
+      "highlight": {
+        "x": 22,
+        "y": 200,
+        "w": 1864,
+        "h": 780,
+        "label": "품목별 제조원가"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "04-aggregate.png",
+      "caption": "원가분석 집계: 브랜드 → 품목그룹 → 품번 단계로 원가 구성비·원가/kg·판매가/kg·마진 비교",
+      "cursor": {
+        "x": 232,
+        "y": 68
+      },
+      "click": true,
+      "hover": false,
+      "highlight": {
+        "x": 22,
+        "y": 200,
+        "w": 1864,
+        "h": 780,
+        "label": "단계별 원가·마진"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "05-trend.png",
+      "caption": "원가추이분석: 품목그룹별 기간 원가 범위(최저·평균·최고)와 월별 재료비·노무비·제조경비 증감을 비교",
+      "cursor": {
+        "x": 389,
+        "y": 115
+      },
+      "click": true,
+      "hover": false,
+      "highlight": {
+        "x": 22,
+        "y": 200,
+        "w": 1864,
+        "h": 780,
+        "label": "원가 추이"
+      },
+      "durationMs": 2400
+    }
+  ]
+}

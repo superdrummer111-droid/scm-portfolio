@@ -1,0 +1,125 @@
+{
+  "module": "03-online-sales",
+  "title": "온라인 매출집계: API 조회 → 대시보드 → 주간·월간 비교 → ERP 업로드 양식",
+  "frames": [
+    {
+      "file": "01-api-query.png",
+      "caption": "API 연동 매출 조회: 쿠팡 마켓플레이스·로켓그로스·네이버 주문을 한 번에 조회",
+      "cursor": {
+        "x": 960,
+        "y": 554
+      },
+      "click": false,
+      "highlight": {
+        "x": 629,
+        "y": 375,
+        "w": 662,
+        "h": 357,
+        "label": "채널별 API 조회 완료"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "02-dashboard.png",
+      "caption": "매출 대시보드: 전체 매출 추이·채널별 매출·상품별 순위를 한 화면에서 모니터링",
+      "cursor": {
+        "x": 680,
+        "y": 390
+      },
+      "click": false,
+      "highlight": {
+        "x": 14,
+        "y": 164,
+        "w": 1332,
+        "h": 452,
+        "label": "전체 매출 추이"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "03-weekly.png",
+      "caption": "주간 비교현황: 채널·상품별 주간 매출 비교",
+      "cursor": {
+        "x": 188,
+        "y": 65
+      },
+      "click": true,
+      "highlight": {
+        "x": 127,
+        "y": 47,
+        "w": 122,
+        "h": 36,
+        "label": "주간 비교현황"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "04-monthly.png",
+      "caption": "월간 비교현황: 월별 매출 비교",
+      "cursor": {
+        "x": 300,
+        "y": 65
+      },
+      "click": true,
+      "highlight": {
+        "x": 239,
+        "y": 47,
+        "w": 122,
+        "h": 36,
+        "label": "월간 비교현황"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "05-erp-upload.png",
+      "caption": "ERP 업로드 양식 생성: 조회한 매출을 아마란스 ERP 업로드 양식으로 자동 변환",
+      "cursor": {
+        "x": 522,
+        "y": 65
+      },
+      "click": true,
+      "highlight": {
+        "x": 440,
+        "y": 47,
+        "w": 164,
+        "h": 36,
+        "label": "ERP 업로드 양식 생성"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "06-erp-generate.png",
+      "caption": "업로드 데이터 생성: 네이버 정산 내역 조회 → 품목코드 매칭 → 재고 LOT 배부까지 자동 처리",
+      "cursor": {
+        "x": null,
+        "y": null
+      },
+      "click": true,
+      "highlight": {
+        "x": 674,
+        "y": 478,
+        "w": 572,
+        "h": 152,
+        "label": "ERP 데이터 생성"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "07-erp-preview.png",
+      "caption": "ERP 업로드 미리보기 + 플랫폼별 매출 검수(원본·ERP 양식·기준 금액 3중 대사)",
+      "cursor": {
+        "x": 1526,
+        "y": 223
+      },
+      "click": false,
+      "highlight": {
+        "x": 1144,
+        "y": 155,
+        "w": 763,
+        "h": 136,
+        "label": "매출 검수"
+      },
+      "durationMs": 2400
+    }
+  ]
+}

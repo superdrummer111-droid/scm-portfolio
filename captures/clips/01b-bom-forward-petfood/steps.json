@@ -1,0 +1,142 @@
+{
+  "module": "01b-bom-forward-petfood",
+  "title": "정전개 MRP(펫푸드): 입력 → 구매량 산출 → 부족만 보기",
+  "frames": [
+    {
+      "file": "01-start.png",
+      "caption": "정전개 화면: 왼쪽 완제품 목록에서 생산할 제품을 고른다",
+      "cursor": {
+        "x": 224,
+        "y": 150
+      },
+      "click": false,
+      "highlight": {
+        "x": 126,
+        "y": 132,
+        "w": 195,
+        "h": 35,
+        "label": "완제품 검색"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "02-search.png",
+      "caption": "완제품 검색: 품번·한글명·영문명으로 바로 찾기",
+      "cursor": {
+        "x": 224,
+        "y": 150
+      },
+      "click": true,
+      "highlight": {
+        "x": 126,
+        "y": 132,
+        "w": 195,
+        "h": 35,
+        "label": "검색어 입력"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "03-select.png",
+      "caption": "제품 선택 즉시 BOM 전개: 원부자재별 총소요량·가용재고·과부족·구매필요수량 산출",
+      "cursor": {
+        "x": 107,
+        "y": 228
+      },
+      "click": true,
+      "highlight": {
+        "x": 50,
+        "y": 205,
+        "w": 113,
+        "h": 46,
+        "label": "완제품 선택"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "04-result.png",
+      "caption": "구매필요수량·단가·구매필요금액·최근거래처·리드타임·생산권장일까지 한 화면에",
+      "cursor": {
+        "x": 1153,
+        "y": 595
+      },
+      "click": false,
+      "highlight": {
+        "x": 394,
+        "y": 161,
+        "w": 1518,
+        "h": 868,
+        "label": "정전개 결과"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "05-input-qty.png",
+      "caption": "목표 생산량(톤)을 입력하면 소요량과 구매필요수량이 즉시 다시 계산된다",
+      "cursor": {
+        "x": 1510,
+        "y": 150
+      },
+      "click": true,
+      "highlight": {
+        "x": 1472,
+        "y": 132,
+        "w": 76,
+        "h": 35,
+        "label": "목표 생산량 입력"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "06-total.png",
+      "caption": "구매필요금액 총합계 자동 산출",
+      "cursor": {
+        "x": 1153,
+        "y": 974
+      },
+      "click": false,
+      "highlight": {
+        "x": 398,
+        "y": 997,
+        "w": 1500,
+        "h": 26,
+        "label": "구매필요금액 총합계"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "07-shortage-hover.png",
+      "caption": "「부족만 보기」로 부족한 자재만 추리기",
+      "cursor": {
+        "x": 1616,
+        "y": 150
+      },
+      "click": false,
+      "highlight": {
+        "x": 1574,
+        "y": 132,
+        "w": 83,
+        "h": 35,
+        "label": "부족만 보기"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "08-shortage-on.png",
+      "caption": "부족 자재만 남은 구매 대상 목록",
+      "cursor": {
+        "x": 1616,
+        "y": 150
+      },
+      "click": true,
+      "highlight": {
+        "x": 1574,
+        "y": 132,
+        "w": 83,
+        "h": 35,
+        "label": "부족만 보기 켜짐"
+      },
+      "durationMs": 2200
+    }
+  ]
+}

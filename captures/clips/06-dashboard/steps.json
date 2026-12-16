@@ -1,0 +1,114 @@
+{
+  "module": "06-dashboard",
+  "title": "대시보드: 파트별 생산·매출·원부자재 → 사용량 추이 → 자재 안전재고",
+  "frames": [
+    {
+      "file": "01-pet-medicine.png",
+      "caption": "펫의약 대시보드: 매출·액제/정제 생산량·원부자재 구매금액을 전년 대비와 함께 실시간 공유",
+      "cursor": {
+        "x": 960,
+        "y": 214
+      },
+      "click": false,
+      "hover": false,
+      "highlight": {
+        "x": 18,
+        "y": 160,
+        "w": 1884,
+        "h": 108,
+        "label": "핵심 지표"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "02-pet-food.png",
+      "caption": "펫푸드 대시보드: 매출·원부자재 구매·생산량(톤)·출고 파레트·차량 환산",
+      "cursor": {
+        "x": 98,
+        "y": 67
+      },
+      "click": true,
+      "hover": false,
+      "highlight": {
+        "x": 14,
+        "y": 172,
+        "w": 1892,
+        "h": 76,
+        "label": "펫푸드 핵심 지표"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "03-chart-hover.png",
+      "caption": "월별 생산실적: 올해와 전년 같은 달을 겹쳐 추이 비교 (마우스를 올리면 수치 표시)",
+      "cursor": {
+        "x": 853,
+        "y": 363
+      },
+      "click": false,
+      "hover": true,
+      "highlight": {
+        "x": 648,
+        "y": 292,
+        "w": 626,
+        "h": 372,
+        "label": "월별 생산실적 비교"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "04-material-usage.png",
+      "caption": "원부자재 사용량: 구매입고·생산출고 원장으로 자재별 사용량 추이를 연도 비교",
+      "cursor": {
+        "x": 329,
+        "y": 67
+      },
+      "click": true,
+      "hover": false,
+      "highlight": {
+        "x": 14,
+        "y": 160,
+        "w": 1892,
+        "h": 880,
+        "label": "자재사용량 추이"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "05-safety-stock.png",
+      "caption": "자재 안전재고: 최근 사용실적·리드타임·안전 여유일로 자재별 안전재고와 발주 필요 시점을 가이드",
+      "cursor": {
+        "x": 671,
+        "y": 67
+      },
+      "click": true,
+      "hover": false,
+      "highlight": {
+        "x": 14,
+        "y": 140,
+        "w": 1892,
+        "h": 900,
+        "label": "자재 안전재고"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "06-safety-stock-sub.png",
+      "caption": "부자재 탭 전환: 포장재 등 부자재도 같은 기준으로 안전재고 산출",
+      "cursor": {
+        "x": 92,
+        "y": 172
+      },
+      "click": true,
+      "hover": false,
+      "highlight": {
+        "x": 14,
+        "y": 140,
+        "w": 1892,
+        "h": 900,
+        "label": "부자재 안전재고"
+      },
+      "durationMs": 2400
+    }
+  ]
+}

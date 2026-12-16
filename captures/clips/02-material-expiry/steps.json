@@ -1,0 +1,42 @@
+{
+  "module": "02-material-expiry",
+  "title": "원자재 유통기한 관리: 유통기한 화면 구조 → 종합재고 LOT 목록",
+  "frames": [
+    {
+      "file": "01-expiry-columns.png",
+      "caption": "원자재 유통기한 관리: LOT 번호에서 유통기한을 읽어 남은 일수·가용여부·재고금액·로트별 배치 분량·성적서를 한 줄에 표시 (캡처 시점 대상 장소 재고 0로트)",
+      "cursor": {
+        "x": 960,
+        "y": 145
+      },
+      "click": false,
+      "hover": false,
+      "highlight": {
+        "x": 8,
+        "y": 119,
+        "w": 1904,
+        "h": 52,
+        "label": "남은 일수 · 유통기한 · LOT · 성적서"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "02-lot-stock.png",
+      "caption": "종합재고현황: ERP 재고현황 불러오기로 갱신한 LOT별 기말재고 (LOT 번호에 제조일·유통기한 포함)",
+      "cursor": {
+        "x": 188,
+        "y": 67
+      },
+      "click": true,
+      "hover": false,
+      "highlight": {
+        "x": 14,
+        "y": 120,
+        "w": 1892,
+        "h": 880,
+        "label": "LOT별 재고"
+      },
+      "durationMs": 2400
+    }
+  ]
+}

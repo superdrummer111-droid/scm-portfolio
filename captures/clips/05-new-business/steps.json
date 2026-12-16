@@ -1,0 +1,96 @@
+{
+  "module": "05-new-business",
+  "title": "신규업체 프로젝트: 원료 대조 → 무상사급 → 포장 규격별 원가 산출 → 사업성 검토 → 생산구매계획",
+  "frames": [
+    {
+      "file": "01-materials.png",
+      "caption": "원료목록: 제조지시서 원료 ↔ 허가 원료 ↔ ERP 코드를 자동 매칭하고 성적서 연결 여부까지 대조",
+      "cursor": {
+        "x": 960,
+        "y": 515
+      },
+      "click": false,
+      "hover": false,
+      "highlight": {
+        "x": 8,
+        "y": 145,
+        "w": 1904,
+        "h": 739,
+        "label": "배치별 원료 대조표"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "02-free-supply.png",
+      "caption": "무상사급: 고객사 무상 공급 원료와 구매 원료를 구분해 원가에서 제외",
+      "cursor": {
+        "x": 325,
+        "y": 67
+      },
+      "click": true,
+      "hover": false,
+      "highlight": {
+        "x": 8,
+        "y": 137,
+        "w": 1904,
+        "h": 148,
+        "label": "무상사급 자재"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "03-cost.png",
+      "caption": "원가 산출: 원료별 투입량 × 견적 단가 × MOQ로 1배치 재료비와 포장 규격별 개당 재료비·원재료비율 계산",
+      "cursor": {
+        "x": 488,
+        "y": 67
+      },
+      "click": true,
+      "hover": false,
+      "highlight": {
+        "x": 8,
+        "y": 115,
+        "w": 1904,
+        "h": 91,
+        "label": "포장 규격별 원가"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "04-business-review.png",
+      "caption": "사업성 검토: 재료비·판매가를 SCM에서 연동해 연도별 수익성·BEP·투자 회수 시점 시뮬레이션",
+      "cursor": {
+        "x": 576,
+        "y": 67
+      },
+      "click": true,
+      "hover": false,
+      "highlight": {
+        "x": 16,
+        "y": 490,
+        "w": 1872,
+        "h": 560,
+        "label": "연도별 수익성 요약"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "05-production-plan.png",
+      "caption": "생산구매계획: 연간 계획수량 → 원료 소요량·MOQ 구매수량·구매금액 자동 산출",
+      "cursor": {
+        "x": 675,
+        "y": 67
+      },
+      "click": true,
+      "hover": false,
+      "highlight": {
+        "x": 14,
+        "y": 300,
+        "w": 1892,
+        "h": 740,
+        "label": "원료 소요량 및 구매금액"
+      },
+      "durationMs": 2400
+    }
+  ]
+}

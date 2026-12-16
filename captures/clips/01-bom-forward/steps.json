@@ -1,0 +1,227 @@
+{
+  "module": "01-bom-forward",
+  "title": "정전개 MRP: 입력 → 구매량 산출 → 부족만 보기 → 성적서 → 견적 메일",
+  "frames": [
+    {
+      "file": "01-start.png",
+      "caption": "정전개: 왼쪽 완제품 목록에서 생산할 제품을 고른다 (펫의약 34종)",
+      "cursor": {
+        "x": 220,
+        "y": 150
+      },
+      "click": false,
+      "highlight": {
+        "x": 119,
+        "y": 132,
+        "w": 202,
+        "h": 35,
+        "label": "완제품 검색"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "02-search.png",
+      "caption": "품번·한글명·영문명으로 완제품 검색",
+      "cursor": {
+        "x": 220,
+        "y": 150
+      },
+      "click": true,
+      "highlight": {
+        "x": 119,
+        "y": 132,
+        "w": 202,
+        "h": 35,
+        "label": "검색어 입력"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "03-select.png",
+      "caption": "완제품을 누르면 기준일자에 유효한 BOM을 즉시 전개",
+      "cursor": {
+        "x": 107,
+        "y": 236
+      },
+      "click": true,
+      "highlight": {
+        "x": 50,
+        "y": 205,
+        "w": 113,
+        "h": 62,
+        "label": "완제품 선택"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "04-result.png",
+      "caption": "원부자재별 총소요량·로트별 재고·가용재고·입고예정·과부족·구매필요수량 산출",
+      "cursor": {
+        "x": null,
+        "y": null
+      },
+      "click": false,
+      "highlight": {
+        "x": 394,
+        "y": 161,
+        "w": 1518,
+        "h": 868,
+        "label": "정전개 결과"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "05-input-batch.png",
+      "caption": "배치수량 입력 (1 → 3배치)",
+      "cursor": {
+        "x": 1510,
+        "y": 150
+      },
+      "click": true,
+      "highlight": {
+        "x": 1472,
+        "y": 132,
+        "w": 76,
+        "h": 35,
+        "label": "배치수량 입력"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "06-recalc.png",
+      "caption": "입력 즉시 구매필요수량(MOQ 반영)·단가·구매필요금액 재계산",
+      "cursor": {
+        "x": null,
+        "y": null
+      },
+      "click": false,
+      "highlight": {
+        "x": 1362,
+        "y": 161,
+        "w": 286,
+        "h": 872,
+        "label": "구매량 산출"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "07-total.png",
+      "caption": "구매필요금액 총합계 자동 집계",
+      "cursor": {
+        "x": 1148,
+        "y": 1010
+      },
+      "click": false,
+      "highlight": {
+        "x": 398,
+        "y": 997,
+        "w": 1500,
+        "h": 26,
+        "label": "구매필요금액 총합계"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "08-shortage.png",
+      "caption": "「부족만 보기」: 과부족이 음수인 자재만 남겨 구매 대상으로 확정",
+      "cursor": {
+        "x": 1616,
+        "y": 150
+      },
+      "click": true,
+      "highlight": {
+        "x": 1574,
+        "y": 132,
+        "w": 83,
+        "h": 35,
+        "label": "부족만 보기"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "09-item-hover.png",
+      "caption": "품목명을 누르면",
+      "cursor": {
+        "x": 617,
+        "y": 221
+      },
+      "click": false,
+      "highlight": {
+        "x": 576,
+        "y": 206,
+        "w": 81,
+        "h": 29,
+        "label": "품목명 클릭"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "10-coa.png",
+      "caption": "해당 자재의 원료 성적서(COA)를 바로 확인",
+      "cursor": {
+        "x": null,
+        "y": null
+      },
+      "click": true,
+      "highlight": {
+        "x": 204,
+        "y": 16,
+        "w": 1512,
+        "h": 1049,
+        "label": "자재 성적서"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "11-purchase-progress.png",
+      "caption": "구매 대상은 자재구매관리 → 구매진행으로 이어진다 (구매계획별 발주·입고 상태 관리)",
+      "cursor": {
+        "x": 249,
+        "y": 69
+      },
+      "click": true,
+      "highlight": {
+        "x": 197,
+        "y": 48,
+        "w": 104,
+        "h": 42,
+        "label": "구매진행"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "12-select-rows.png",
+      "caption": "견적을 요청할 자재 선택",
+      "cursor": {
+        "x": null,
+        "y": null
+      },
+      "click": true,
+      "highlight": {
+        "x": 385,
+        "y": 285,
+        "w": 25,
+        "h": 169,
+        "label": "자재 선택"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "13-mail-compose.png",
+      "caption": "Hiworks 견적 요청 메일 작성창: 선택 자재·구매예상수량 표가 본문에 자동 삽입 (발송하지 않음)",
+      "cursor": {
+        "x": null,
+        "y": null
+      },
+      "click": true,
+      "highlight": {
+        "x": 114,
+        "y": 6,
+        "w": 1692,
+        "h": 1068,
+        "label": "견적 요청 메일 작성"
+      },
+      "durationMs": 2200
+    }
+  ]
+}

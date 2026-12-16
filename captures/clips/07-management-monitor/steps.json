@@ -1,0 +1,96 @@
+{
+  "module": "07-management-monitor",
+  "title": "경영현황관리: 수불부 집계 → 재고자산수불부 → 충당금 → 원가보고서 → 원가분석",
+  "frames": [
+    {
+      "file": "01-ledger-summary.png",
+      "caption": "수불부 집계: ERP 재고자산수불부를 계정구분·파트별 기초·입고·출고·기말 금액으로 자동 집계",
+      "cursor": {
+        "x": 954,
+        "y": 478
+      },
+      "click": false,
+      "hover": false,
+      "highlight": {
+        "x": 22,
+        "y": 142,
+        "w": 1864,
+        "h": 672,
+        "label": "계정구분별 수불 집계"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "02-inventory-ledger.png",
+      "caption": "재고자산수불부: 기준월 품목별 수불부 원본을 ERP에서 불러와 결산 자료로 보관",
+      "cursor": {
+        "x": 550,
+        "y": 73
+      },
+      "click": true,
+      "hover": false,
+      "highlight": {
+        "x": 22,
+        "y": 142,
+        "w": 1864,
+        "h": 850,
+        "label": "재고자산수불부"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "03-allowance.png",
+      "caption": "충당금 설정: 유통기한·불용재고 기준 충당금 계산내역과 월별 조정 요약을 자동 산출",
+      "cursor": {
+        "x": 677,
+        "y": 73
+      },
+      "click": true,
+      "hover": false,
+      "highlight": {
+        "x": 22,
+        "y": 142,
+        "w": 1864,
+        "h": 850,
+        "label": "충당금 계산"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "04-cost-report.png",
+      "caption": "원가보고서: ERP 프로젝트별 원장과 수불부 재료비를 대사해 차이를 바로 확인",
+      "cursor": {
+        "x": 915,
+        "y": 73
+      },
+      "click": true,
+      "hover": false,
+      "highlight": {
+        "x": 22,
+        "y": 142,
+        "w": 1864,
+        "h": 430,
+        "label": "원장 ↔ 수불부 대사"
+      },
+      "durationMs": 2400
+    },
+    {
+      "file": "05-cost-trend.png",
+      "caption": "원가분석: 제품별 월별 생산단가와 전월 대비 증감으로 원가 변동 세부내역 추적",
+      "cursor": {
+        "x": 1019,
+        "y": 73
+      },
+      "click": true,
+      "hover": false,
+      "highlight": {
+        "x": 22,
+        "y": 142,
+        "w": 1864,
+        "h": 850,
+        "label": "제품별 제조원가 추이"
+      },
+      "durationMs": 2400
+    }
+  ]
+}
