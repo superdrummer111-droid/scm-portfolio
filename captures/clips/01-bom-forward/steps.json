@@ -1,6 +1,6 @@
 {
   "module": "01-bom-forward",
-  "title": "정전개 MRP: 입력 → 구매량 산출 → 부족만 보기 → 성적서 → 견적 메일",
+  "title": "정전개 MRP: 계획수량 입력 → 소요량 계산 → 부족자재 → 성적서 → 견적 메일·품의서 → 발주·입고 확인",
   "frames": [
     {
       "file": "01-start.png",
@@ -72,7 +72,7 @@
     },
     {
       "file": "05-input-batch.png",
-      "caption": "배치수량 입력 (1 → 3배치)",
+      "caption": "계획수량 입력: 배치수량 1 → 3배치",
       "cursor": {
         "x": 1510,
         "y": 150
@@ -89,7 +89,7 @@
     },
     {
       "file": "06-recalc.png",
-      "caption": "입력 즉시 구매필요수량(MOQ 반영)·단가·구매필요금액 재계산",
+      "caption": "자재소요량 계산: 입력 즉시 구매필요수량(MOQ 반영)·단가·구매필요금액 재계산",
       "cursor": {
         "x": null,
         "y": null
@@ -123,7 +123,7 @@
     },
     {
       "file": "08-shortage.png",
-      "caption": "「부족만 보기」: 과부족이 음수인 자재만 남겨 구매 대상으로 확정",
+      "caption": "부족자재 산출: 「부족만 보기」로 과부족이 음수인 자재만 남겨 구매 대상 확정",
       "cursor": {
         "x": 1616,
         "y": 150
@@ -157,7 +157,7 @@
     },
     {
       "file": "10-coa.png",
-      "caption": "해당 자재의 원료 성적서(COA)를 바로 확인",
+      "caption": "자재 성적서 추출: DB에 등록된 원료 성적서(COA)와 자재 정보를 자동으로 불러온다",
       "cursor": {
         "x": null,
         "y": null
@@ -174,7 +174,7 @@
     },
     {
       "file": "11-purchase-progress.png",
-      "caption": "구매 대상은 자재구매관리 → 구매진행으로 이어진다 (구매계획별 발주·입고 상태 관리)",
+      "caption": "구매 대상은 자재구매관리 → 구매진행으로 이어진다",
       "cursor": {
         "x": 249,
         "y": 69
@@ -208,7 +208,7 @@
     },
     {
       "file": "13-mail-compose.png",
-      "caption": "Hiworks 견적 요청 메일 작성창: 선택 자재·구매예상수량 표가 본문에 자동 삽입 (발송하지 않음)",
+      "caption": "견적 요청 메일: 미리 정해 둔 템플릿에 선택 자재·구매예상수량 표가 자동 삽입되고 성적서 첨부 (발송하지 않음)",
       "cursor": {
         "x": null,
         "y": null
@@ -222,6 +222,42 @@
         "label": "견적 요청 메일 작성"
       },
       "durationMs": 2200
+    },
+    {
+      "file": "11-purchase-progress.png",
+      "extra": true,
+      "caption": "품의서도 같은 화면에서 바로 작성해 결재 요청",
+      "cursor": {
+        "x": 1503,
+        "y": 151
+      },
+      "click": true,
+      "highlight": {
+        "x": 1458,
+        "y": 139,
+        "w": 90,
+        "h": 26,
+        "label": "품의서 작성"
+      },
+      "durationMs": 2200
+    },
+    {
+      "file": "11-purchase-progress.png",
+      "extra": true,
+      "caption": "발주·입고 확인: 발주부터 ERP와 연동해 자재별 발주 상태와 입고 상황까지 한 시스템에서 확인",
+      "cursor": {
+        "x": null,
+        "y": null
+      },
+      "click": false,
+      "highlight": {
+        "x": 450,
+        "y": 180,
+        "w": 150,
+        "h": 740,
+        "label": "ERP 발주상태 · 입고상태"
+      },
+      "durationMs": 2600
     }
   ]
 }

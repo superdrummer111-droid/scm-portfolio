@@ -118,7 +118,7 @@ function openComparison(){
  const active=playing
  if(active)toggle()
  const [headers,...rows]=data.comparison
- comparison.innerHTML='<div><button>닫기 ×</button><strong>계산에서 견적 요청까지</strong><p>표준 절차 기준이며 회사별 설정에 따라 달라질 수 있습니다.</p></div><table><thead><tr>'+headers.map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((cell,i)=>'<td data-label="'+esc(headers[i])+'">'+esc(cell).replace(/\([^)]*M[DE]\d[^)]*\)/g,'<small>$&</small>')+'</td>').join('')+'</tr>').join('')+'</tbody></table>'
+ comparison.innerHTML='<div><button>닫기 ×</button><strong>계산에서 입고 확인까지</strong><p>표준 절차 기준이며 회사별 설정에 따라 달라질 수 있습니다.</p></div><table><thead><tr>'+headers.map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map((cell,i)=>'<td data-label="'+esc(headers[i])+'">'+esc(cell).replace(/\([^)]*M[DE]\d[^)]*\)/g,'<small>$&</small>')+'</td>').join('')+'</tr>').join('')+'</tbody></table>'
  comparison.querySelector('button').onclick=()=>comparison.close()
  comparison.onclose=null
  comparison.showModal()
